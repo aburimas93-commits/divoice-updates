@@ -1,1 +1,1 @@
-{"versionCode":3,"versionName":"2.0.1","apkUrl":"https://raw.githubusercontent.com/aburimas93-commits/divoice-updates/main/DiVoice-platform.apk","changelog":"تفعيل وتشخيص زر الصوت على المقود"}
+﻿{"versionCode":4,"versionName":"2.0.2","apkUrl":"https://raw.githubusercontent.com/aburimas93-commits/divoice-updates/main/DiVoice-platform.apk","sha256":"db84a688fef21daad3be9ed56b6cc77a65f2402a0b1d076a3398fba81f980026","changelog":"تحسين أمان ADB وفحص SHA-256 للتحديث التلقائي وزر المقود"}
