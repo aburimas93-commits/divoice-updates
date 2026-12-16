@@ -1,1 +1,7 @@
-﻿{"versionCode":5,"versionName":"2.0.3","apkUrl":"https://raw.githubusercontent.com/aburimas93-commits/divoice-updates/main/DiVoice-platform.apk","sha256":"23b41f78bfd6eba1b2da292ff3c4e6569e696be5c95b068323e10724e44e085e","changelog":"إصلاح تسكير الشباك للنص، أمان السرعة، والطقس والأسئلة الناطقة"}
+{
+  "versionCode": 5,
+  "versionName": "2.0.3",
+  "apkUrl": "https://raw.githubusercontent.com/aburimas93-commits/divoice-updates/main/DiVoice-platform.apk",
+  "sha256": "51a5cc753668faac034da441c52552fd4bd8a409fbc2ac76fd8f6c7d3cdf7ef8",
+  "changelog": "ربط زر المقود، إصلاح التحديث الهوائي، تحسين الأمان وبوابة السرعة، والطقس"
+}
